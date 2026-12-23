@@ -1,0 +1,9 @@
+# Personal schedules, including nested iCloud exports
+[0-9][0-9][0-9][0-9]-[0-9][0-9].[jJ][sS][oO][nN]
+!/examples/2030-04.json
+shift-calendar-cache.json
+shift-calendar-cache.json.*
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
