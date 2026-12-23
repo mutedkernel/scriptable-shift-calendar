@@ -24,9 +24,9 @@ test('README example is the complete synthetic month', () => {
   assert.equal(Object.keys(script().app.compileMonth('2030-04', example['2030-04'])).length, 30);
 });
 
-test('all four screenshots are linked PNGs with only pixel and color data', () => {
+test('all eight screenshots are linked PNGs with only pixel and color data', () => {
   const paths = [...readme.matchAll(/<img src="([^"]+)"/g)].map(m=>m[1]);
-  assert.equal(paths.length,4);
+  assert.equal(paths.length,8);
   assert.deepEqual(paths.sort(), fs.readdirSync('screenshots').map(f=>'screenshots/'+f).sort());
   for (const path of paths) {
     const bytes = fs.readFileSync(path);
