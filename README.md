@@ -22,22 +22,31 @@ calendar. You enter your schedule once a month in a simple text file.
 
 ## Screenshots
 
-### Home Screen Widgets
+### Light mode
 
 <p align="center">
-  <img src="screenshots/small-widget.png" width="190" alt="Small Widget">
-  <img src="screenshots/medium-widget.png" width="380" alt="Medium Widget">
+  <img src="screenshots/small-widget-light.png" width="190" alt="Small widget, light mode">
+  <img src="screenshots/medium-widget-light.png" width="380" alt="Medium widget, light mode">
 </p>
 
-### Large Widget & Interactive Calendar
+<p align="center">
+  <img src="screenshots/large-widget-light.png" width="280" alt="Large widget, light mode">
+  <img src="screenshots/monthly-calendar-light.png" width="280" alt="Monthly calendar, light mode">
+</p>
+
+### Dark mode
 
 <p align="center">
-  <img src="screenshots/large-widget.png" width="280" alt="Large Widget">
-  <img src="screenshots/monthly-calendar.png" width="280" alt="Monthly Calendar">
+  <img src="screenshots/small-widget-dark.png" width="190" alt="Small widget, dark mode">
+  <img src="screenshots/medium-widget-dark.png" width="380" alt="Medium widget, dark mode">
+</p>
+
+<p align="center">
+  <img src="screenshots/large-widget-dark.png" width="280" alt="Large widget, dark mode">
+  <img src="screenshots/monthly-calendar-dark.png" width="280" alt="Monthly calendar, dark mode">
 </p>
 
 The author confirms that the schedules pictured above are fictional.
-The large widget shows an earlier version of the night shift label.
 
 ## Installation
 
@@ -206,8 +215,7 @@ your Home Screen can see your shifts.
   iOS controls actual widget refresh timing.
 - The summary counts shift starts, free days and unknown days. Overnight
   endings are not counted twice. It does not calculate payroll or hours.
-- This release candidate still needs native iPhone testing. iPad behavior
-  has not been verified.
+- iPad behavior has not been verified.
 
 ## Technical details
 
